@@ -1,0 +1,21 @@
+{
+  "pair_id": "nagapuri-pair1",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting",
+    "authors": "Haoyi Zhou, Shanghang Zhang, Jieqi Peng, Shuai Zhang, Jianxin Li, Hui Xiong, Wancai Zhang",
+    "year": 2021,
+    "doi_or_url": "https://arxiv.org/abs/2012.07436"
+  },
+  "paper_b": {
+    "title": "Are Transformers Effective for Time Series Forecasting?",
+    "authors": "Ailing Zeng, Muxi Chen, Lei Zhang, Qiang Xu",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2205.13504"
+  },
+  "conflicting_claim": "Transformer-based architectures such as Informer provide superior predictive performance for long-term time-series forecasting compared to simpler forecasting methods.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Experiments, Tables 1 and 2: Informer achieves lower forecasting errors than many of the evaluated baselines, including recurrent neural networks and alternative Transformer-based models.",
+  "evidence_b": "Section 5.2: Simple linear forecasting models outperform several Transformer-based forecasting models, including Informer, across the evaluated long-term time-series forecasting benchmarks.",
+  "explanation": "Paper A demonstrates that Informer improves long-term forecasting performance relative to its selected baselines. Paper B challenges the superiority of Transformer-based forecasting by introducing simple linear baselines that achieve lower prediction errors across the evaluated benchmarks. The disagreement arises primarily from differences in baseline selection and evaluation methodology. Paper B demonstrates that complex Transformer architectures are not necessarily required for accurate long-term time-series forecasting."
+}

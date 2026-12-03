@@ -1,0 +1,21 @@
+{
+  "pair_id": "nagapuri-pair3",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Attention is not Explanation",
+    "authors": "Sarthak Jain, Byron C. Wallace",
+    "year": 2019,
+    "doi_or_url": "https://aclanthology.org/N19-1357/"
+  },
+  "paper_b": {
+    "title": "Attention is not not Explanation",
+    "authors": "Sarah Wiegreffe, Yuval Pinter",
+    "year": 2019,
+    "doi_or_url": "https://aclanthology.org/D19-1002/"
+  },
+  "conflicting_claim": "Attention weights in recurrent neural network models can provide meaningful explanations of model predictions.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Sections 4.1 and 4.2: The authors report weak correlations between attention weights and other feature-importance measures and demonstrate that substantially different attention distributions can produce nearly identical predictions.",
+  "evidence_b": "The authors introduce alternative evaluation methods, including uniform-attention baselines, random-seed variance analysis, diagnostic models and end-to-end adversarial attention training, to challenge the criteria used to reject attention as an explanation.",
+  "explanation": "Paper A argues that standard attention weights should not automatically be interpreted as meaningful explanations because alternative attention distributions can produce similar predictions. Paper B challenges whether these experimental criteria are sufficient to dismiss attention as an explanation. It argues that the usefulness of attention depends on the definition of explanation and the evaluation methods employed. The disagreement therefore arises primarily from different definitions and evaluation criteria for explainability."
+}

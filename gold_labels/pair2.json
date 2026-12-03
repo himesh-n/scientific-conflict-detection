@@ -1,0 +1,21 @@
+{
+  "pair_id": "nagapuri-pair2",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "On Large-Batch Training for Deep Learning: Generalization Gap and Sharp Minima",
+    "authors": "Nitish Shirish Keskar, Dheevatsa Mudigere, Jorge Nocedal, Mikhail Smelyanskiy, Ping Tak Peter Tang",
+    "year": 2017,
+    "doi_or_url": "https://arxiv.org/abs/1609.04836"
+  },
+  "paper_b": {
+    "title": "Train longer, generalize better: closing the generalization gap in large batch training of neural networks",
+    "authors": "Elad Hoffer, Itay Hubara, Daniel Soudry",
+    "year": 2017,
+    "doi_or_url": "https://arxiv.org/abs/1705.08741"
+  },
+  "conflicting_claim": "Large-batch training leads to poorer generalization because it tends to converge to sharper minima than small-batch training.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 2.2: Experimental comparisons show that large-batch training achieves lower test accuracy than small-batch training despite achieving comparable training performance. The sharpness analysis associates large-batch training with sharper minima.",
+  "evidence_b": "The experimental results demonstrate that the generalization gap can be reduced or eliminated by adapting the learning rate, increasing the number of parameter updates and introducing Ghost Batch Normalization.",
+  "explanation": "Paper A associates the generalization gap with the tendency of large-batch optimization to converge to sharper minima. Paper B argues that insufficient parameter updates are a major cause of the generalization gap rather than large batch size itself. By adapting the training procedure, Paper B demonstrates that large-batch training can achieve generalization performance comparable to small-batch training. The disagreement concerns the underlying cause of the generalization gap and the methodology used to overcome it."
+}
