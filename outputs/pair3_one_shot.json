@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Attention mechanisms provide meaningful explanations for model predictions.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A reports extensive experiments showing that attention weights are largely uncorrelated with feature importance and cannot be trusted as explanations. Paper B disputes this, arguing that with alternative evaluation methods and definitions, attention can yield meaningful explanations. The two papers thus reach opposite conclusions about the explanatory value of attention."
+}

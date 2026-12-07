@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Transformer-based models (e.g., Informer) achieve superior long-sequence time-series forecasting performance versus other methods",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A presents extensive experiments on four large-scale datasets showing Informer significantly outperforms existing methods, supporting the effectiveness of Transformers for LSTF. Paper B, however, reports that on nine real-life datasets simple one-layer linear models consistently beat all sophisticated Transformer-based LTSF models, arguing Transformers are ineffective. These opposite empirical outcomes constitute a direct contradiction."
+}

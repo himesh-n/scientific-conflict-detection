@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "The cause of the generalization gap in large-batch training: Paper A attributes it to convergence to sharp minima, while Paper B attributes it to an insufficient number of weight updates (training length) rather than batch size itself.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A argues that large batches inherently lead to sharp minima, which degrade generalization. Paper B argues that the gap arises because large batches perform fewer updates, and can be eliminated by training longer or using Ghost Batch Normalization. The disagreement centers on the underlying mechanism rather than on empirical results."
+}

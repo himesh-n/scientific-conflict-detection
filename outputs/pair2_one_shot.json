@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "The cause of the generalization gap in large-batch training is convergence to sharp minima (Paper A) versus being due to a reduced number of parameter updates rather than batch size (Paper B).",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A attributes poorer generalization of large-batch training to the geometry of the minima (sharp vs flat) caused by gradient noise. Paper B argues the gap stems from the smaller number of weight updates and can be removed by altering the training schedule, not by the sharpness of minima. These differing explanations constitute a methodological disagreement about the underlying mechanism."
+}

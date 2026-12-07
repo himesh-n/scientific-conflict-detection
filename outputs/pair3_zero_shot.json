@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether attention weights can serve as meaningful explanations for model predictions",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A presents extensive experiments showing that learned attention weights are largely uncorrelated with gradient-based importance measures and that different attention distributions can yield the same predictions, concluding that attention does not provide useful explanations. Paper B disputes this, arguing that the claim depends on definition and methodology, and provides alternative tests that demonstrate attention can be interpreted meaningfully, thereby asserting that attention can serve as an explanation."
+}
